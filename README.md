@@ -55,3 +55,7 @@ Moving the gate to level 40 **significantly lowers 7-day retention**, by 0.82 pe
    source .venv/bin/activate
    pip install -r requirements.txt
    ```
+
+## License
+
+The code is under the [MIT License](LICENSE).
